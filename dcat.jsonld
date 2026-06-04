@@ -1,0 +1,18 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "downloadURL": "https://packrift.github.io/research-assets/asset-index.json",
+      "mediaType": "application/json"
+    },
+    {
+      "@type": "DataDownload",
+      "downloadURL": "https://packrift.github.io/research-assets/asset-index.jsonld",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "landingPage": "https://packrift.github.io/research-assets/",
+  "title": "Packrift Public Research Asset Index Source"
+}

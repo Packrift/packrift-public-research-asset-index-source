@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://github.com/Packrift/packrift-public-research-asset-index-source/raw/main/sitemap.xml

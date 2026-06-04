@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "creator": {
+    "@type": "Organization",
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "description": "A crawlable Packrift catalog of public packaging research assets, solver fixtures, unit signals, cube-efficiency data, weight-density data, dimensional-weight review data, fit/substitution evidence, procurement readiness data, and machine-readable sidecars.",
+  "hasPart": [
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/data/unit-signals.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/data/unit-signals.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/data/unit-signals.jsonl",
+          "encodingFormat": "application/x-ndjson"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/apis.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/apis.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/openapi.yaml",
+          "encodingFormat": "application/yaml"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/openapi.yaml",
+          "encodingFormat": "application/yaml"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/api-catalog",
+          "encodingFormat": "application/linkset+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/api-catalog.json",
+          "encodingFormat": "application/linkset+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/host-meta",
+          "encodingFormat": "application/xrd+xml"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/.well-known/host-meta.json",
+          "encodingFormat": "application/jrd+json"
+        }
+      ],
+      "name": "Packrift Pack Count and Unit Signal Atlas",
+      "url": "https://packrift.github.io/"
+    },
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/procurement-readiness-index/data/readiness-index.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/procurement-readiness-index/data/readiness-index.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/procurement-readiness-index/data/readiness-index.jsonl",
+          "encodingFormat": "application/x-ndjson"
+        }
+      ],
+      "name": "Packrift Procurement Readiness Index",
+      "url": "https://packrift.github.io/procurement-readiness-index/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Packrift SKU Evidence Cards",
+      "url": "https://packrift.github.io/sku-evidence-cards/"
+    },
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/instance-index.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/instance-index.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/publication-kit/packrift-packingsolver-fixtures-v2026.05.31.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "name": "Packrift Benchmark Navigator and Packingsolver Fixtures",
+      "url": "https://packrift-benchmark-navigator.vercel.app/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Packrift Dimensional Weight Atlas",
+      "url": "https://packrift-dimensional-weight-atlas.vercel.app/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Packrift SKU Fit and Substitution Matrix",
+      "url": "https://packrift-fit-substitution-matrix.vercel.app/"
+    },
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift-operations-resource-graph.vercel.app/metadata.json",
+          "encodingFormat": "application/ld+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift-operations-resource-graph.vercel.app/ro-crate-metadata.json",
+          "encodingFormat": "application/json"
+        }
+      ],
+      "name": "Packrift Operations Resource Graph",
+      "url": "https://packrift-operations-resource-graph.vercel.app/"
+    },
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/data/cube-efficiency.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/data/cube-efficiency.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/data/cube-efficiency.jsonl",
+          "encodingFormat": "application/x-ndjson"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/data/cube-efficiency.schema.json",
+          "encodingFormat": "application/schema+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/data/stats.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/.well-known/agent-manifest.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/packrift-cube-efficiency-atlas/sitemap.xml",
+          "encodingFormat": "application/xml"
+        }
+      ],
+      "name": "Packrift Catalog Cube Efficiency Atlas",
+      "url": "https://packrift.github.io/packrift-cube-efficiency-atlas/"
+    },
+    {
+      "@type": "Dataset",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/data/weight-density.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/data/weight-density.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/data/weight-density.jsonl",
+          "encodingFormat": "application/x-ndjson"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/data/weight-density.schema.json",
+          "encodingFormat": "application/schema+json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/data/stats.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/.well-known/agent-manifest.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://packrift.github.io/weight-density-atlas/sitemap.xml",
+          "encodingFormat": "application/xml"
+        }
+      ],
+      "name": "Packrift Weight Density Atlas",
+      "url": "https://packrift.github.io/weight-density-atlas/"
+    }
+  ],
+  "license": "https://packrift.com/policies/terms-of-service",
+  "name": "Packrift Public Research Asset Index",
+  "url": "https://packrift.github.io/research-assets/"
+}

@@ -1,0 +1,123 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "about": [
+        "packaging catalog data",
+        "pack count signals",
+        "unit price signals",
+        "unit weight signals",
+        "public research assets",
+        "Packrift"
+      ],
+      "dateModified": "2026-05-31T21:30:00Z",
+      "datePublished": "2026-05-30T20:35:03.002Z",
+      "description": "Public Packrift pack-count, unit-signal, and research-asset index files for static catalog discovery and citation.",
+      "hasPart": [
+        {
+          "@id": "data/unit-signals.csv"
+        },
+        {
+          "@id": "data/unit-signals.json"
+        },
+        {
+          "@id": "data/unit-signals.jsonl"
+        },
+        {
+          "@id": "research-assets/"
+        },
+        {
+          "@id": "research-assets/asset-index.json"
+        },
+        {
+          "@id": "research-assets/asset-index.jsonld"
+        },
+        {
+          "@id": "llms.txt"
+        },
+        {
+          "@id": "llms-full.txt"
+        },
+        {
+          "@id": "sitemap.xml"
+        },
+        {
+          "@id": "datapackage.json"
+        },
+        {
+          "@id": "dcat.jsonld"
+        },
+        {
+          "@id": "datacite.json"
+        },
+        {
+          "@id": "CITATION.cff"
+        }
+      ],
+      "name": "Packrift Pack Count and Unit Signal Atlas",
+      "publisher": {
+        "@id": "https://packrift.com/#organization"
+      },
+      "url": "https://packrift.github.io/"
+    },
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "encodingFormat": "application/ld+json",
+      "name": "RO-Crate metadata for the Packrift GitHub Pages public corpus"
+    },
+    {
+      "@id": "https://packrift.com/#organization",
+      "@type": "Organization",
+      "name": "Packrift LLC",
+      "url": "https://packrift.com/"
+    },
+    {
+      "@id": "research-assets/",
+      "@type": "DataCatalog",
+      "description": "Crawlable cross-asset index for Packrift public research resources, solver fixtures, dataset sidecars, and citation metadata.",
+      "name": "Packrift Public Research Asset Index",
+      "url": "https://packrift.github.io/research-assets/"
+    },
+    {
+      "@id": "research-assets/asset-index.json",
+      "@type": "File",
+      "contentUrl": "https://packrift.github.io/research-assets/asset-index.json",
+      "encodingFormat": "application/json",
+      "name": "Packrift public research asset index JSON"
+    },
+    {
+      "@id": "research-assets/asset-index.jsonld",
+      "@type": "File",
+      "contentUrl": "https://packrift.github.io/research-assets/asset-index.jsonld",
+      "encodingFormat": "application/ld+json",
+      "name": "Packrift public research asset index JSON-LD"
+    },
+    {
+      "@id": "data/unit-signals.csv",
+      "@type": "File",
+      "contentUrl": "https://packrift.github.io/data/unit-signals.csv",
+      "encodingFormat": "text/csv",
+      "name": "Packrift unit signals CSV"
+    },
+    {
+      "@id": "data/unit-signals.json",
+      "@type": "File",
+      "contentUrl": "https://packrift.github.io/data/unit-signals.json",
+      "encodingFormat": "application/json",
+      "name": "Packrift unit signals JSON"
+    },
+    {
+      "@id": "data/unit-signals.jsonl",
+      "@type": "File",
+      "contentUrl": "https://packrift.github.io/data/unit-signals.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "name": "Packrift unit signals JSONL"
+    }
+  ]
+}

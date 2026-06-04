@@ -1,0 +1,7 @@
+# Packrift Public Research Asset Index Source
+
+- Canonical public index: https://packrift.github.io/research-assets/
+- Public JSON sidecar: https://packrift.github.io/research-assets/asset-index.json
+- Public JSON-LD sidecar: https://packrift.github.io/research-assets/asset-index.jsonld
+- Source package generated: 2026-06-04T08:18:33+00:00
+- Boundary: public readback only; excludes private commerce, credential, local, deployment, and live checkout data.

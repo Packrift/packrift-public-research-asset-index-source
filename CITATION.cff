@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Packrift Public Research Asset Index Source"
+message: "Public source package for the Packrift Public Research Asset Index."
+authors:
+  - name: "Packrift LLC"
+date-released: "2026-06-04"
+url: "https://packrift.github.io/research-assets/"

@@ -1,0 +1,10 @@
+# Packrift Public Research Asset Index Source
+
+This public source package documents the live Packrift Public Research Asset Index and its public machine-readable sidecars.
+
+Canonical index: https://packrift.github.io/research-assets/
+Asset families: 9
+JSON-LD datasets: 9
+Declared public URLs: 124
+
+Excluded materials: GitHub Pages deployment logs, local scripts, IndexNow receipts, private Shopify/Admin data, supplier cost, private margin, customer/order/cart/payment identifiers, private freight data, live price, live inventory, checkout, delivery, search-ranking, AI-placement, and endorsement claims.

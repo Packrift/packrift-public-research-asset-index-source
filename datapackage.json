@@ -1,0 +1,23 @@
+{
+  "created": "2026-06-04T08:18:33+00:00",
+  "homepage": "https://packrift.github.io/research-assets/",
+  "name": "packrift-public-research-asset-index-source",
+  "resources": [
+    {
+      "format": "json",
+      "name": "research-asset-index",
+      "path": "data/research-asset-index.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "research-assets",
+      "path": "data/research-assets.jsonl"
+    },
+    {
+      "format": "json",
+      "name": "declared-public-urls",
+      "path": "data/declared-public-urls.json"
+    }
+  ],
+  "title": "Packrift Public Research Asset Index Source"
+}

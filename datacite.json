@@ -1,0 +1,19 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": 2026,
+  "publisher": "Packrift LLC",
+  "titles": [
+    {
+      "title": "Packrift Public Research Asset Index Source"
+    }
+  ],
+  "types": {
+    "resourceType": "Public research asset index source package",
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift.github.io/research-assets/"
+}

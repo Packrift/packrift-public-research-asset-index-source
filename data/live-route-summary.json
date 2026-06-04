@@ -1,0 +1,50 @@
+{
+  "anchor_count": 53,
+  "asset_count": 9,
+  "asset_index_sha256": "591b2c7df8266f4b73cb036bc3f8118e9646ac683c42db2c8497da636276904f",
+  "asset_index_status": 200,
+  "bridge_challenge_markers": [],
+  "bridge_contains_research_index": true,
+  "bridge_noindex": false,
+  "bridge_status": 200,
+  "canonical_challenge_markers": [],
+  "canonical_final_url": "https://packrift.github.io/research-assets/",
+  "canonical_noindex": false,
+  "canonical_status": 200,
+  "canonical_url": "https://packrift.github.io/research-assets/",
+  "declared_public_url_count": 124,
+  "generated_at": "2026-06-04T08:18:33+00:00",
+  "jsonld_dataset_count": 9,
+  "jsonld_sha256": "4cf8188e638875aac2bf1b74d77981c656ce61d1f792e43d906fc86a4d4ba75d",
+  "jsonld_status": 200,
+  "not_for": [
+    "freight quote",
+    "supplier-cost file",
+    "substitute approval",
+    "live inventory promise",
+    "margin model",
+    "checkout commitment"
+  ],
+  "ro_crate_graph_count": 9,
+  "ro_crate_sha256": "958b64bfbd62085da93d78d54ac60f2e1e26183525ba7bed6202def2c71a6d2a",
+  "ro_crate_status": 200,
+  "robots_mentions_research_assets": true,
+  "robots_mentions_sitemap": true,
+  "robots_status": 200,
+  "safe_use": [
+    "static public discovery",
+    "citation",
+    "dataset review",
+    "maintainer context",
+    "AI-agent grounding for public Packrift resource assets"
+  ],
+  "sitemap_contains_required_urls": {
+    "https://packrift.github.io/research-assets/": true,
+    "https://packrift.github.io/research-assets/asset-index.json": true,
+    "https://packrift.github.io/research-assets/asset-index.jsonld": true,
+    "https://packrift.github.io/ro-crate-metadata.json": true
+  },
+  "sitemap_status": 200,
+  "title": "Packrift Public Research Asset Index",
+  "total_declared_urls": 124
+}

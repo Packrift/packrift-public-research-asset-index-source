@@ -1,0 +1,8 @@
+build_public_research_asset_index_source.py
+github-*.html
+github-*.json
+github-*.txt
+swh-*.html
+swh-*.json
+swh-*.txt
+*readback-evidence*.json
